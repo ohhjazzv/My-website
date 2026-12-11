@@ -279,3 +279,41 @@ p , li {
     color: rgba (255, 255, 255, 0.85);
 }
 
+body {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px
+    }
+
+    h1{
+       font-size: 1.8rem;
+       text-align: center; 
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+}
+
+hr {
+    border: none; 
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    margin: 20px 0;
+}
+
+ul li {
+    margin-bottom: 6px;
+    line-height: 1.5;
+}
+
+p{
+    line-height: 1.6;
+    max-width: 65ch;
+}
