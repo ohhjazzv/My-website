@@ -169,3 +169,40 @@ li {
         margin: 0px 8px;
     }
 }
+
+body {
+    animation: fadein 0.6s ease;
+}
+
+@keyframes fadein {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.photo {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo:hover {
+    transform: translateY(-6px);
+    background-color: #242424;
+}
+
+.photo:hover img, .photo:hover video {
+    filter: brightness(1);
+}
+
+.nav a {
+    position: relative;
+}
+
+.nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background-color: #aaa;
+    transition: width 0.3s ease;
+}
