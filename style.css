@@ -206,3 +206,76 @@ body {
     background-color: #aaa;
     transition: width 0.3s ease;
 }
+
+.nav a::hover::after {
+    width: 100%;
+}
+
+a {
+    transition: color 0.2s ease;
+}
+
+li::marker {
+    color: #777
+}
+
+::selection {
+    background: white;
+    color: #0f1115;
+}
+
+* {
+    box-sizing : border-box;
+}
+
+img, video {
+    max-widhth: 100%;
+    height:auto
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gaps: 10px;
+    }
+}
+
+@media (max-width: 380px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+h1 {
+    text-shadow: 0 2px 8px rgba (0, 0, 0, 0.5);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.photo-card {
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.photo-card:hover {
+    box-shadow: 0 6px 14px rgba (0, 0, 0, 0.6);
+}
+
+footer {
+    border-top: 1px rgba (255, 255, 255, 0.15);
+    padding-top: 16px;
+    margin-top: 40px;
+}
+
+p , li {
+    color: rgba (255, 255, 255, 0.85);
+}
+
